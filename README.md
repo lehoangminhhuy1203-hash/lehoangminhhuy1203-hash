@@ -1,6 +1,6 @@
-# Chào bạn, mình là Lê Hoàng Minh Huy
+# Hi everyone, mình tên Lê Hoàng Minh Huy.
 
-Sinh viên năm 3 ngành Toán tin ứng dụng và Khoa học dữ liệu, Đại học Sài Gòn. Mình theo hướng Data Science vì thích khám phá dữ liệu và tạo ra thứ người khác dùng được.
+Sinh viên ngành Khoa học dữ liệu, Đại học Sài Gòn. Mình theo hướng Data Science vì thích khám phá dữ liệu và tạo ra thứ người khác dùng được.
 
 ### Dự án
 
@@ -10,7 +10,7 @@ Sinh viên năm 3 ngành Toán tin ứng dụng và Khoa học dữ liệu, Đ�
 
 ### Đang học
 
-SQL nâng cao, sau đó là trực quan hóa dữ liệu với Amazon Athena và QuickSight.
+SQL nâng cao, sau đó là trực quan hóa dữ liệu với Amazon Athena và QuickSight. Các chứng chỉ từ AWS
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lehoangminhhuy1203-hash/lehoangminhhuy1203-hash/output/github-snake-dark.svg" />
